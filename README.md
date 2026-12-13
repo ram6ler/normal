@@ -1,3 +1,5 @@
+<mark>Discontinued; use [Probably](https://github.com/ram6ler/probably) instead.</mark>
+
 # normal
 
 A simple library for working with the normal probability distribution.
